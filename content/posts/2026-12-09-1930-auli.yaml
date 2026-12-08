@@ -1,0 +1,202 @@
+id: 2026-12-09-1930-auli
+type: carousel
+pillar: exact-itinerary
+destination: Auli
+topic: 'Auli in December 2026, 4 days from Delhi without the ropeway (it has been shut since January 2023). Night bus to Rishikesh, a dawn bus to Joshimath, stays in Joshimath, and a ₹100–500 shared jeep to the Auli slopes. Includes a chairlift and Gorson Bugyal snow day plus an optional GMVN ski lesson. Core travel per person: about ₹2,000–3,400 for return buses, ₹200–1,000 for jeeps and ₹500 for the chairlift, plus Joshimath rooms from about ₹999 a night.'
+scheduled_at: '2026-12-09T19:30:00+05:30'
+status: skip
+style: panel
+images:
+- media/posts/2026-12-09-1930-auli/01.jpg
+- media/posts/2026-12-09-1930-auli/02.jpg
+- media/posts/2026-12-09-1930-auli/03.jpg
+- media/posts/2026-12-09-1930-auli/04.jpg
+- media/posts/2026-12-09-1930-auli/05.jpg
+- media/posts/2026-12-09-1930-auli/06.jpg
+- media/posts/2026-12-09-1930-auli/07.jpg
+- media/posts/2026-12-09-1930-auli/08.jpg
+- media/posts/2026-12-09-1930-auli/09.jpg
+slides:
+- kind: cover
+  photo: 1
+  title: The Auli ropeway in every reel is shut
+  body: Our 4-day December route from Delhi without it
+  text_position: bottom
+  photo_shows: red-white ropeway tower, wires, snowy peaks, blue sky
+  reel_text: 'Auli''s ropeway: shut since 2023'
+- kind: info
+  photo: 5
+  title: 'First: snow isn''t guaranteed'
+  body: The first proper snowfall usually lands mid-December to early January. Go after about 20 December and check a snow report before booking.
+  text_position: bottom
+  photo_shows: hillside with patchy snow, tents and huts
+  reel_text: Snow? Go after 20 December
+- kind: info
+  photo: 3
+  title: 'Night 0: Overnight bus to Rishikesh'
+  body: UTC non-AC seaters from Delhi start at ₹420, about 5-6 hours. Reach Rishikesh before 08:45, when the last Joshimath bus leaves.
+  text_position: top
+  photo_shows: river winding through forested hills at dusk
+  reel_text: 'Night 0: ₹420 bus to Rishikesh'
+- kind: info
+  photo: 6
+  title: 'Day 1: Dawn bus to Joshimath'
+  body: 'About 253 km and 9-10 hours, Tehri Garhwal buses from ₹499. Sleep in Joshimath and withdraw cash there: Auli has no ATMs.'
+  text_position: top
+  photo_shows: deep river valley, pine trees, one snow peak
+  reel_text: 'Day 1: 253 km to Joshimath'
+- kind: info
+  photo: 2
+  title: 'Day 2: Jeep up, chairlift ride'
+  body: 'Shared jeep from Joshimath to the slopes, ₹100-500 one way. Then the GMVN chairlift: ₹500 round trip at 2024 rates.'
+  text_position: top
+  photo_shows: snowy hill road, parked cars, child walking
+  reel_text: 'Day 2: shared jeep from ₹100'
+- kind: info
+  photo: 4
+  title: 'Day 3: Gorson Bugyal and skis'
+  body: Walk about 3 km from Auli to Gorson Bugyal, snow-covered in winter. GMVN ski lessons are ₹400 a day; in December, ask on the day.
+  text_position: bottom
+  photo_shows: snowy slope, oak forest, grey peak behind
+  reel_text: 'Day 3: ski lesson just ₹400'
+- kind: info
+  photo: 8
+  title: 'Day 4: Back to Delhi'
+  body: Leave Joshimath at dawn and change buses at Rishikesh. Delhi to Joshimath by road takes 14-16 hours, so start early.
+  text_position: top
+  photo_shows: rocky ridges, one snow peak, clear blue sky
+  reel_text: 'Day 4: dawn bus, 14-16 hours'
+- kind: info
+  photo: 0
+  title: What the travel costs
+  body: Return buses about ₹1,840-2,440 and shared jeeps ₹200-1,000 per person. Add the chairlift (₹500 in 2024) and rooms.
+  text_position: top
+  photo_shows: snowy trail, pine trees, snow-dusted ridges
+  reel_text: 'Buses: about ₹1,840-2,440 return'
+- kind: cta
+  photo: 7
+  title: Save this for your trip
+  body: Follow @pixloholidays for real budgets and real routes for Indian travellers.
+  text_position: top
+  photo_shows: feet in boots standing in deep snow
+  reel_text: Save this for your trip
+caption: |-
+  Auli in December 2026: a 4-day plan from Delhi by bus, without the ropeway ❄️
+  The Joshimath–Auli ropeway has been shut since January 2023, and GMVN still listed it as closed in October 2026. Skip any package that includes it.
+  Snow isn't guaranteed. Before about 20 December you'll likely see brown slopes with old patches, so check a snow report before you book.
+  In Auli, peak pricing runs from about 20 December to 5 January and beds are very limited. Book your Joshimath stay early. Budget stays in Auli start near ₹999 a night 🏔️
+  The chairlift's 2026 opening date and fare aren't out yet. GMVN's multi-day ski courses start in January, so in December expect only day lessons or gear hire.
+  Carry cash and expect weak network on the slopes. After fresh snow, the road up may need taxis with chains. Badrinath closes on 16 November, so there's no add-on trip 🚌
+  Planning this trip? DM us "TRIP"
+hashtags:
+- auli
+- aulisnow
+- joshimath
+- uttarakhandtourism
+- budgettravelindia
+alt_text: A tall red-and-white ropeway tower with cables runs against a deep blue sky, with snow-covered peaks and dark green trees behind it.
+music_mood: adventure
+route:
+  from:
+    name: Delhi
+    lat: 28.6139
+    lon: 77.209
+  to:
+    name: Auli
+    lat: 30.555
+    lon: 79.5643
+  note: About 490 km by road
+photos:
+- id: unsplash:PblTA6onlYM
+  file: media/cache/unsplash_PblTA6onlYM.jpg
+  credit:
+    name: Sandeep Rana
+    source: Unsplash
+    link: https://unsplash.com/@cellfishme?utm_source=pixlo&utm_medium=referral
+- id: unsplash:1SoS3y2uBxg
+  file: media/cache/unsplash_1SoS3y2uBxg.jpg
+  credit:
+    name: siddharth kushwaha
+    source: Unsplash
+    link: https://unsplash.com/@sidkush?utm_source=pixlo&utm_medium=referral
+- id: unsplash:sdPZr1xRXT4
+  file: media/cache/unsplash_sdPZr1xRXT4.jpg
+  credit:
+    name: rohan shah
+    source: Unsplash
+    link: https://unsplash.com/@rohanshah657?utm_source=pixlo&utm_medium=referral
+- id: unsplash:ckRfZv_8uJM
+  file: media/cache/unsplash_ckRfZv_8uJM.jpg
+  credit:
+    name: Prasanta Kr Dutta
+    source: Unsplash
+    link: https://unsplash.com/@pkddapacific?utm_source=pixlo&utm_medium=referral
+- id: unsplash:rWSI8zxpzus
+  file: media/cache/unsplash_rWSI8zxpzus.jpg
+  credit:
+    name: Anuj Yadav
+    source: Unsplash
+    link: https://unsplash.com/@yadav_anuj?utm_source=pixlo&utm_medium=referral
+- id: unsplash:sSz0Hk5rjsw
+  file: media/cache/unsplash_sSz0Hk5rjsw.jpg
+  credit:
+    name: Vivek
+    source: Unsplash
+    link: https://unsplash.com/@viveksxr?utm_source=pixlo&utm_medium=referral
+- id: unsplash:3Hx-bWh05OQ
+  file: media/cache/unsplash_3Hx-bWh05OQ.jpg
+  credit:
+    name: Hemant Tyagi
+    source: Unsplash
+    link: https://unsplash.com/@hemanttyagi?utm_source=pixlo&utm_medium=referral
+- id: unsplash:uKlgMqdMJB8
+  file: media/cache/unsplash_uKlgMqdMJB8.jpg
+  credit:
+    name: Abhijit Das
+    source: Unsplash
+    link: https://unsplash.com/@moodydude?utm_source=pixlo&utm_medium=referral
+- id: unsplash:QbxCaIJcljI
+  file: media/cache/unsplash_QbxCaIJcljI.jpg
+  credit:
+    name: rohan shah
+    source: Unsplash
+    link: https://unsplash.com/@rohanshah657?utm_source=pixlo&utm_medium=referral
+sources:
+- https://badrinath-temple.org/joshimath-and-auli/
+- https://blog.travelkhana.com/rail-info/reach-joshimath-delhi-train-air-road-car
+- https://gmvnonline.com/skiing
+- https://suzutravels.com/auli-in-december/
+- https://trawell.in/uttarakhand/auli/gorson-bugyal-gurso-bugyal
+- https://ukhill.com/travel-guide/rishikesh-to-auli-travel-guide
+- https://www.abhibus.com/buses/12530/NewDelhi-Rishikesh
+- https://www.abhibus.com/buses/171172/Rishikesh-Joshimath
+- https://www.makemytrip.com/bus-tickets/joshimath-city-online-booking.html
+- https://www.panwartourtravels.com/b-detail.php?seo=joshimath-to-auli-distance-travel-guide-2026
+- https://yatradham.org/yatradham-destinations/uttarakhand/auli/budget-stay.html
+review:
+  hook_score: 8
+  issues:
+  - 'Slides 5-6 never say where you sleep on nights 2 and 3. If it is Joshimath, the jeep goes up twice, so the slide 8 jeep cost (₹200-1,000 = one round trip) is too low. Add ''Sleep: Joshimath'' to slides 5 and 6 and change slide 8 to ₹400-2,000.'
+  - Slide 8 ends with 'add rooms' and no number. Give a total per person, for example travel about ₹X-Y plus rooms from about ₹999 a night, so the slide is worth saving.
+  - 'Slide 5: add ''usually reopens before Christmas, confirm with GMVN'' to the chairlift line so readers travelling in early December don''t take the 2024 fare as current.'
+generated_by: opus
+reel:
+  video: media/posts/2026-12-09-1930-auli/reel.mp4
+  cover: media/posts/2026-12-09-1930-auli/reel_cover.jpg
+  mode: auto
+  duration: 23.5
+  title_behind_subject: false
+  route_map: true
+  music:
+    id: original:3961973464
+    file: media/cache/music/original_2026-12-09-1930-auli.wav
+    title: Pixlo Original - Auli
+    artist: Pixlo
+    source: original
+    license: own
+    bpm: 95.0
+    start: 0.0
+    mood: adventure
+    instruments: sampled
+  scheduled_at: '2026-12-09T19:30:00+05:30'
+  status: scheduled
