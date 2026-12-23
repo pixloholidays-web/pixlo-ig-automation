@@ -1,0 +1,189 @@
+id: 2026-12-25-1930-udaipur
+type: carousel
+pillar: where-to-go-this-month
+destination: Udaipur
+topic: 'Udaipur in the last week of December 2026, grouped by vibe: Festival (Shilpgram Utsav, until 30 Dec, ₹60 entry), Lake (₹180 Pichola boat from Doodh Talai), Culture night (₹125 Dharohar show), Sunset (₹165 Sajjangarh) and Birds (Menar wetland, about 45 km away). The four city tickets add up to ₹530 per person.'
+scheduled_at: '2026-12-25T19:30:00+05:30'
+status: skip
+style: classic
+images:
+- media/posts/2026-12-25-1930-udaipur/01.jpg
+- media/posts/2026-12-25-1930-udaipur/02.jpg
+- media/posts/2026-12-25-1930-udaipur/03.jpg
+- media/posts/2026-12-25-1930-udaipur/04.jpg
+- media/posts/2026-12-25-1930-udaipur/05.jpg
+- media/posts/2026-12-25-1930-udaipur/06.jpg
+- media/posts/2026-12-25-1930-udaipur/07.jpg
+- media/posts/2026-12-25-1930-udaipur/08.jpg
+slides:
+- kind: cover
+  photo: 0
+  title: Udaipur has 1,000 folk artists for ₹60, until 30 December
+  body: 4 tickets, 2 days, about ₹530 per adult
+  text_position: top
+  photo_shows: smiling folk musician in an orange turban playing a string instrument by an ochre wall
+  reel_text: 1,000 folk artists, ₹60, until 30 December
+- kind: info
+  photo: 1
+  title: 'Festival: what ₹60 gets you'
+  body: 82 folk art forms, about 400 craft stalls and food from about 12 states. Shilpgram Utsav also has main-stage shows every evening.
+  text_position: bottom
+  photo_shows: handicraft shopfront with carved wooden figures, frames and old signs on a white wall
+  reel_text: 'Festival: 82 folk arts, 400 craft stalls'
+- kind: info
+  photo: 4
+  title: 'Lake: the ₹180 boat'
+  body: Lake Pichola boats from Doodh Talai are listed at ₹180. The City Palace boat to Jag Mandir is ₹600. Check fares at the jetty.
+  text_position: bottom
+  photo_shows: City Palace and lakefront buildings seen across Lake Pichola at golden hour
+  reel_text: 'Lake: ₹180 boat, not ₹600'
+- kind: info
+  photo: 5
+  title: 'Culture night: one hour, ₹125'
+  body: Dharohar is a dance show at Bagore Ki Haveli, 7 PM to 8 PM. It clashes with Shilpgram's evening stage, so pick separate nights.
+  text_position: bottom
+  photo_shows: yellow haveli with carved balconies and scalloped stone arches in warm evening light
+  reel_text: 'Culture night: 1-hour dance show, ₹125'
+- kind: info
+  photo: 6
+  title: 'Sunset: check the closing time'
+  body: Sajjangarh, the Monsoon Palace, costs ₹165. It may close at 5:30 PM, before the roughly 5:55 PM sunset. Confirm last entry.
+  text_position: top
+  photo_shows: hazy hilltop view over an Udaipur lake, the city and distant hills
+  reel_text: Sunset 5:55 PM, gates may shut 5:30
+- kind: info
+  photo: 2
+  title: 'Day 1: boat, then the fair'
+  body: 'Take the Doodh Talai boat by day. Reach Shilpgram before the 6 PM main stage. Pre-book your ride back: cabs are scarce after dark.'
+  text_position: top
+  photo_shows: white lakeside buildings with arched windows under a clear blue sky
+  reel_text: 'Day 1: boat, then 6 PM folk stage'
+- kind: info
+  photo: 3
+  title: 'Day 2: Sajjangarh, then Dharohar'
+  body: 'Sajjangarh opens at 9 AM. Go late afternoon if last entry allows. Dharohar starts at 7 PM. All four tickets: ₹530 per adult.'
+  text_position: top
+  photo_shows: woman in a green and gold Rajasthani outfit by the water, domed pavilions behind
+  reel_text: 'Day 2: hilltop, dance. Total tickets ₹530'
+- kind: cta
+  photo: 7
+  title: Save this for your trip
+  body: Follow @pixloholidays for real ticket prices and day-by-day plans for trips across India.
+  text_position: bottom
+  photo_shows: yellow and turquoise palace-style balconies above a blue swimming pool
+  reel_text: Save this for your trip
+caption: |-
+  Udaipur in December 2026: Shilpgram Utsav ends 30 December, and here's a 2-day plan around it 🎭
+
+  🎟️ The ₹530 covers Shilpgram ₹60, Doodh Talai boat ₹180, Dharohar ₹125 and Sajjangarh ₹165. Transport, camera and vehicle fees, and City Palace (₹400) are extra.
+  Fair hours are usually 11 AM to 9 PM. Confirm the hours and the ₹60 ticket at the gate. Boat fares and timings also change by season.
+  A half-hourly festival bus from Surajpol ran in 2025. Recheck it for this year.
+  🧥 Days are around 26°C but nights drop to about 9°C, so carry a jacket for the evening shows.
+  🐦 Got an extra day? Menar, the bird village, is about 45 km away. October to March is the season, but sightings aren't guaranteed.
+  This is Udaipur's busiest week. Room rates go up and trains may be full, so check both before you plan anything else.
+
+  Planning this trip? DM us "TRIP"
+hashtags:
+- udaipur
+- shilpgramutsav
+- incredibleindia
+- rajasthantourism
+- udaipurdiaries
+alt_text: A smiling folk musician in an orange and red turban and a bright pink and yellow outfit sits on the ground playing a string instrument against an ochre wall.
+music_mood: upbeat
+route:
+  from:
+    name: Delhi
+    lat: 28.6139
+    lon: 77.209
+  to:
+    name: Udaipur
+    lat: 24.5854
+    lon: 73.7125
+  note: 743 km, 13 hours by train
+photos:
+- id: unsplash:1xFmRke6A84
+  file: media/cache/unsplash_1xFmRke6A84.jpg
+  credit:
+    name: Swastik Arora
+    source: Unsplash
+    link: https://unsplash.com/@swastikarora?utm_source=pixlo&utm_medium=referral
+- id: unsplash:IhzVMbNhnWY
+  file: media/cache/unsplash_IhzVMbNhnWY.jpg
+  credit:
+    name: Shivani Gulgule
+    source: Unsplash
+    link: https://unsplash.com/@shivani_1?utm_source=pixlo&utm_medium=referral
+- id: unsplash:WFGcKdDlMkI
+  file: media/cache/unsplash_WFGcKdDlMkI.jpg
+  credit:
+    name: Laura Lezman
+    source: Unsplash
+    link: https://unsplash.com/@lauralezman?utm_source=pixlo&utm_medium=referral
+- id: unsplash:ivg4Orra8dI
+  file: media/cache/unsplash_ivg4Orra8dI.jpg
+  credit:
+    name: Shubham Sharan
+    source: Unsplash
+    link: https://unsplash.com/@shubhamsharan?utm_source=pixlo&utm_medium=referral
+- id: unsplash:t2x2R0ZpXpw
+  file: media/cache/unsplash_t2x2R0ZpXpw.jpg
+  credit:
+    name: Maitree Patel
+    source: Unsplash
+    link: https://unsplash.com/@maitree_?utm_source=pixlo&utm_medium=referral
+- id: unsplash:i8xLOeNHNsU
+  file: media/cache/unsplash_i8xLOeNHNsU.jpg
+  credit:
+    name: Vikram Chouhan Udaipur Web Designer
+    source: Unsplash
+    link: https://unsplash.com/@vikramudaipur?utm_source=pixlo&utm_medium=referral
+- id: unsplash:VewhzooaiLQ
+  file: media/cache/unsplash_VewhzooaiLQ.jpg
+  credit:
+    name: Devesh Sangwan
+    source: Unsplash
+    link: https://unsplash.com/@deveshsangwan?utm_source=pixlo&utm_medium=referral
+- id: unsplash:3L6fj57S2Nw
+  file: media/cache/unsplash_3L6fj57S2Nw.jpg
+  credit:
+    name: Bhavesh Rao
+    source: Unsplash
+    link: https://unsplash.com/@bhaveshr1?utm_source=pixlo&utm_medium=referral
+sources:
+- https://rsis.ramsar.org/ris/2567
+- https://solonomads.com/guides/india/hostels
+- https://travelsa.ai/destinations/udaipur/planning-your-trip/udaipur-ticket-prices-timings
+- https://travelsa.ai/destinations/udaipur/things-to-do/shilpgram
+- https://udaipurtimes.com/events/governor-to-inaugurate-udaipur-shilpgram-utsav/cid19748137.htm
+- https://udaipurtimes.com/events/shilpgram-festival-2026-a-unique-display-of-folk-colors/cid19738504.htm
+- https://www.confirmtkt.com/train-seat-availability/12963-mewar-express
+- https://www.devendragarh.com/blogs/udaipur-in-december
+- https://www.incredibleindia.gov.in/en/rural-tourism/menar
+review:
+  hook_score: 8
+  issues:
+  - Slide 2 states the ₹60 ticket as confirmed, but it is only the expected fee and the caveat sits in the caption. Add 'Expected entry ₹60, confirm at the gate' to the slide, and use 'around 1,000' artists on the cover if it fits.
+  - Slides 6 and 7 mostly repeat slides 3 to 5 (Doodh Talai boat, Sajjangarh last entry, Dharohar at 7 PM). Turn them into tight timed plans with new detail, such as the fair's usual 11 AM opening and the roughly 20-minute drive from the old city to Shilpgram.
+  - Slide 5 warns that Sajjangarh may close before sunset but gives no alternative. Add a useful backup, such as Gangaur Ghat, which has no entry fee, so the slide is worth saving.
+generated_by: opus
+reel:
+  video: media/posts/2026-12-25-1930-udaipur/reel.mp4
+  cover: media/posts/2026-12-25-1930-udaipur/reel_cover.jpg
+  mode: auto
+  duration: 21.2
+  title_behind_subject: true
+  route_map: true
+  music:
+    id: original:1027654602
+    file: media/cache/music/original_2026-12-25-1930-udaipur.wav
+    title: Pixlo Original - Udaipur
+    artist: Pixlo
+    source: original
+    license: own
+    bpm: 118.0
+    start: 0.0
+    mood: upbeat
+    instruments: sampled
+  scheduled_at: '2026-12-25T19:30:00+05:30'
+  status: scheduled
