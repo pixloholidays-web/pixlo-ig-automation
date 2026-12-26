@@ -1,0 +1,183 @@
+id: 2026-12-28-1930-jaisalmer
+type: carousel
+pillar: mistakes-to-avoid
+destination: Jaisalmer
+topic: 'Jaisalmer this winter (late Dec 2026 to Jan 2027): 7 first-timer mistakes and what to do instead. Includes planning a night safari on the Sam dunes (entry inside Desert National Park is now banned after sunset), paying the 31 December rate (jeep ₹1,499 → ₹3,999 at one Sam operator), taking a car to the fort between 10 AM and 5 PM, reaching the Jain temples after noon, and heading for the Tanot border point without the online pass.'
+scheduled_at: '2026-12-28T19:30:00+05:30'
+status: skip
+style: bold
+images:
+- media/posts/2026-12-28-1930-jaisalmer/01.jpg
+- media/posts/2026-12-28-1930-jaisalmer/02.jpg
+- media/posts/2026-12-28-1930-jaisalmer/03.jpg
+- media/posts/2026-12-28-1930-jaisalmer/04.jpg
+- media/posts/2026-12-28-1930-jaisalmer/05.jpg
+- media/posts/2026-12-28-1930-jaisalmer/06.jpg
+- media/posts/2026-12-28-1930-jaisalmer/07.jpg
+- media/posts/2026-12-28-1930-jaisalmer/08.jpg
+- media/posts/2026-12-28-1930-jaisalmer/09.jpg
+slides:
+- kind: cover
+  photo: 3
+  title: Your Jaisalmer night safari may already be banned
+  body: 7 first-timer mistakes, and what to do instead
+  text_position: top
+  photo_shows: Jaisalmer Fort at dusk from a rooftop with a candlelit table
+  reel_text: Your Jaisalmer night safari may be banned
+- kind: info
+  photo: 1
+  title: 1. Planning a Sam night safari
+  body: Since October, tourists can't enter dunes inside Desert National Park after sunset. Instead, pick a camp on dunes outside the boundary, such as Lakhmana.
+  text_position: bottom
+  photo_shows: rippled orange sand dunes with desert shrubs, no landmark
+  reel_text: 1. Park dunes shut to tourists after sunset
+- kind: info
+  photo: 0
+  title: 2. Reaching the dunes too late
+  body: December sunset at Sam is around 5:45 PM. Leave Jaisalmer by 3 PM and you can be on the sand by 4:30 PM.
+  text_position: top
+  photo_shows: camel and rider silhouetted on a dune at sunset
+  reel_text: 2. Sunset 5:45 PM, leave by 3
+- kind: info
+  photo: 1
+  title: 3. Missing the New Year markup
+  body: 'One Sam operator, per jeep (6 people max): ₹1,499 standard, ₹3,499 from 25 Dec to 2 Jan, ₹3,999 on 31 Dec. Go from 3 January.'
+  text_position: bottom
+  photo_shows: rippled desert sand in low sunlight, no jeep in frame
+  reel_text: '3. Same jeep: ₹1,499 becomes ₹3,999'
+- kind: info
+  photo: 0
+  title: 4. Trusting the "Sam" camp label
+  body: Some "Sam Sand Dunes" camps sit well before the actual dunes. Get the exact location, and fix ride length and price before you reach the gate.
+  text_position: top
+  photo_shows: camel ride silhouetted against a desert sunset
+  reel_text: 4. Some "Sam" camps aren't at the dunes
+- kind: info
+  photo: 2
+  title: 5. Driving to the fort midday
+  body: Police have reportedly closed the fort to vehicles from 10 AM to 5 PM this season. Walk up. Staying inside? Bring luggage outside those hours.
+  text_position: bottom
+  photo_shows: carved sandstone palace balconies inside Jaisalmer Fort
+  reel_text: '5. Fort: no vehicles 10 AM to 5 PM'
+- kind: info
+  photo: 4
+  title: 6. Visiting the Jain temples after noon
+  body: They're inside the fort. Wikivoyage lists 8 AM to noon, though other guides differ. Go in the morning and leave leather belts and wallets outside.
+  text_position: top
+  photo_shows: wide view of Jaisalmer Fort's bastions above the city, temples not visible
+  reel_text: '6. Jain temples: go before noon'
+- kind: info
+  photo: 1
+  title: 7. No pass for the border
+  body: For the border point near Tanot, each adult must register online individually before the trip. Carry two printed copies and your original ID.
+  text_position: bottom
+  photo_shows: open desert sand and scrub, general scene
+  reel_text: '7. Border point: every adult needs a pass'
+- kind: cta
+  photo: 3
+  title: Save this for your Jaisalmer trip
+  body: Follow @pixloholidays for real budgets, current rules and exact itineraries.
+  text_position: top
+  photo_shows: rooftop seating with Jaisalmer Fort in the distance at dusk
+  reel_text: Save this for your Jaisalmer trip
+caption: |-
+  Jaisalmer winter trip 2026-27: the new Sam dunes night safari rule and 6 other first-timer mistakes 🐪
+
+  The after-sunset ban dates from October 2026 and covers only dunes inside Desert National Park. Ask your camp which side of the boundary its dunes are on.
+  Want it quieter? Khuri is 45-50 km from Jaisalmer, with smaller dunes and fewer touts than Sam, but more basic facilities.
+  Budget: mid-range Sam camps run about ₹4,000-7,000 per couple, rising to ₹15,000-17,000 in Christmas and New Year weeks.
+  Tanot Mata temple and Longewala need only your original photo ID. The online pass is for the border point. Under-12s can go with guardians without a separate pass.
+  Pack for both: 19 January 2026 went from 25.5°C in the day to 9.4°C at night 🧣
+
+  Check before you go: jeep prices are from one Sam operator, so others will differ. Fort vehicle hours, temple timings and border access can change, so confirm locally.
+
+  Planning this trip? DM us "TRIP"
+hashtags:
+- jaisalmer
+- samsanddunes
+- rajasthantourism
+- incredibleindia
+- jaisalmertrip
+alt_text: Jaisalmer Fort glowing at dusk above the city, seen from a rooftop with a candlelit table, pink tablecloth and red cushions.
+music_mood: adventure
+route:
+  from:
+    name: Delhi
+    lat: 28.6139
+    lon: 77.209
+  to:
+    name: Jaisalmer
+    lat: 26.9157
+    lon: 70.9083
+  note: About 15 hours by overnight train
+photos:
+- id: unsplash:wiZKgg8x91I
+  file: media/cache/unsplash_wiZKgg8x91I.jpg
+  credit:
+    name: Shreyas Sane
+    source: Unsplash
+    link: https://unsplash.com/@shreyasdbz?utm_source=pixlo&utm_medium=referral
+- id: unsplash:hXLW82w8M0M
+  file: media/cache/unsplash_hXLW82w8M0M.jpg
+  credit:
+    name: Ivy Aralia Nizar
+    source: Unsplash
+    link: https://unsplash.com/@ivyaralianizar?utm_source=pixlo&utm_medium=referral
+- id: unsplash:Z4-xasSqvRo
+  file: media/cache/unsplash_Z4-xasSqvRo.jpg
+  credit:
+    name: Recyclops Ss
+    source: Unsplash
+    link: https://unsplash.com/@recyclops_?utm_source=pixlo&utm_medium=referral
+- id: unsplash:5ijvy635zhY
+  file: media/cache/unsplash_5ijvy635zhY.jpg
+  credit:
+    name: Hotel Lal Garh Fort and Palace
+    source: Unsplash
+    link: https://unsplash.com/@hotellalgarhfortandpalace?utm_source=pixlo&utm_medium=referral
+- id: unsplash:3GKW_PMipqs
+  file: media/cache/unsplash_3GKW_PMipqs.jpg
+  credit:
+    name: pj bhumika
+    source: Unsplash
+    link: https://unsplash.com/@_bumi____?utm_source=pixlo&utm_medium=referral
+sources:
+- https://discoverindiabycar.com/jaisalmer-desert-safari-guide/
+- https://en.wikivoyage.org/wiki/Jaisalmer
+- https://jaisalmer.net.in/tanot-longewala-permit
+- https://offbeatpeak.com/destination/rajasthan/sam-sand-dunes/
+- https://samsanddunes.co.in/
+- https://www.confirmtkt.com/trains/new-delhi-to-jaisalmer-train-tickets
+- https://www.etvbharat.com/hi/state/jaisalmer-dnp-restriction-only-on-dunes-inside-boundary-lakhmana-exempted-camel-safari-after-sunset-banned-rjs26101507456
+- https://www.etvbharat.com/hi/state/jaisalmer-historic-sonar-fort-vehicle-entry-closed-from-10-am-to-5-pm-rjs26111206040
+- https://www.freepressjournal.in/india/jaisalmers-sam-sand-dunes-face-night-tourism-ban-as-forest-department-restricts-entry-camel-safaris-after-sunset
+- https://www.nationalheraldindia.com/national/online-pass-now-mandatory-for-india-pak-border-visit-near-tanot-mata-temple
+- https://www.patrika.com/jaisalmer-news/winter-shines-again-in-jaisalmer-its-effect-increases-at-night-after-day-20274849
+- https://www.trivenicabs.in/blog/jaisalmer-fort-complete-guide-2026
+review:
+  hook_score: 8
+  issues:
+  - 'Slide 8: add that Tanot Mata temple and Longewala need only an original photo ID. This is currently only in the caption, so swipers may think the whole Tanot trip needs a pass.'
+  - 'Slide 4: ''Go from 3 January'' is abrupt and does not help people with fixed New Year dates. Change it to something like ''Travel from 3 January, or fix your price in advance.'''
+  - 'Slide 7: the text spends space on source disagreement (''Wikivoyage lists... though other guides differ''). Tighten it to ''Hours vary by source, but 8 AM to noon is the safe window'', and add shoes to the items left outside.'
+generated_by: opus
+reel:
+  video: media/posts/2026-12-28-1930-jaisalmer/reel.mp4
+  cover: media/posts/2026-12-28-1930-jaisalmer/reel_cover.jpg
+  mode: auto
+  duration: 21.9
+  title_behind_subject: true
+  route_map: true
+  music:
+    id: original:4038153806
+    file: media/cache/music/original_2026-12-28-1930-jaisalmer.wav
+    title: Pixlo Original - Jaisalmer
+    artist: Pixlo
+    source: original
+    license: own
+    bpm: 102.0
+    start: 0.0
+    mood: adventure
+    instruments: sampled
+  scheduled_at: '2026-12-28T19:30:00+05:30'
+  status: scheduled
